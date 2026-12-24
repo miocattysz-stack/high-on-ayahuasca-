@@ -21,4 +21,6 @@ And now, we're sharing it with everyone.
  **The battlefield is 6b6t.**
  **Merry Christmas, and happy PvPing!**
 
-— **Coniwis_ & CrownFlux**
+— **Coniwis_ & CrownFlux**.  From Strata Crew, for the 6b6t community.
+
+7w7 are actually incels https://discord.gg/kmWfaAPZDx see ya
